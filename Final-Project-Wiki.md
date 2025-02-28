@@ -4,7 +4,7 @@
 Transcoding an input video file with watermark added to protect copyrights.
 
 ## Block Diagram
-
+![123](https://github.com/user-attachments/assets/4bc96e26-de23-4da5-9bb2-7592bb35acc7)
 
 # Target Build System
 The project will be built based on Yocto.
@@ -14,6 +14,7 @@ The project will be running on RaspberryPi 5.
 
 # Open Source Projects Used
 Sever: NGINX
+
 Transcoder: FFmpeg.
 
 # Previously Discussed Content
