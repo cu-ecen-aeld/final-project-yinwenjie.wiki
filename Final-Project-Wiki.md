@@ -3,6 +3,9 @@
 # Overview
 Transcoding an input video file with watermark added to protect copyrights.
 
+## Block Diagram
+
+
 # Target Build System
 The project will be built based on Yocto.
 
